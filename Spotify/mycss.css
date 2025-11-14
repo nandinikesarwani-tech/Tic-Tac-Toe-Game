@@ -8,7 +8,8 @@
 }
 
 body{
-    background-color: rgba(7, 73, 101, 0.582);
+    background-color: black;
+    color: white;
 }
 
 .left{
@@ -28,4 +29,66 @@ body{
     width:14px;
     list-style:none;
     padding-top: 14px;
+    font-weight:bold;
+}
+.ee{
+    gap:15px;
+    display:flex;
+    /* width:14px; */
+    list-style:none;
+    padding-top: 14px;
+    font-weight:bold; 
+}
+.library{
+    min-height: 80vh;
+    position: relative;
+}
+.footer{
+    display: flex;
+    font-size: 10px;
+    color: grey;
+    gap: 10px;
+    /* display: block inline; */
+    position: absolute;
+    bottom: 0;
+
+
+}
+.inside{
+    display: inline;
+    background-color: brown;
+
+}
+.footer a{
+    color: grey;
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  background-color: rgb(34,34,34);
+  border-radius: 5px;
+}
+
+.button {
+  margin-left: auto;     /* moves button block to right */
+  display: flex;
+  gap: 10px;
+}
+
+.button button{
+  padding: 8px 18px;
+  font-weight: bold;
+  border-radius: 20px;
+  border: none;
+}
+.nav img {
+  width: 20px;     /* jitna chota chahiye */
+  height: 20px;
+  cursor: pointer;
+
+}
+.right{
+    margin: 15px 0;
 }
