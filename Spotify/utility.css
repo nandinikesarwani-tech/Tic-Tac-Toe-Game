@@ -38,3 +38,25 @@
 .p-1{
     padding:10px ;
 }
+/* Scrollbar width */
+::-webkit-scrollbar {
+  width: 15px;
+}
+
+/* Track (background — very transparent) */
+::-webkit-scrollbar-track {
+  background: rgba(18, 18, 18, 0.1);   /* almost invisible */
+}
+
+/* Thumb (scroll handle — very light) */
+::-webkit-scrollbar-thumb {
+  background-color: rgba(255, 255, 255, 0.05); /* EXTREMELY light */
+  border-radius: 0px;
+  transition: background-color 0.2s ease;
+}
+
+/* Hover effect (still subtle but visible) */
+::-webkit-scrollbar-thumb:hover {
+    background-color: rgba(255, 255, 255, 0.25); /* slightly brighter on hover */
+
+} 
